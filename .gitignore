@@ -1,0 +1,20 @@
+# Material de clase (apuntes y notebooks de referencia), no se sube
+contexto/
+
+# Datos, modelos y salidas
+*.csv
+*.keras
+*.h5
+data/
+input/
+
+# Python y Jupyter
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
