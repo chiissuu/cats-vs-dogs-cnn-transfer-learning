@@ -1,5 +1,7 @@
 # Perros y gatos con CNN y aprendizaje por transferencia
 
+[![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)](LICENSE)
+
 Clasificación de imágenes de perros y gatos con redes neuronales convolucionales en Keras y TensorFlow. Es la práctica de la asignatura de Inteligencia Artificial (curso 2026-2027), presentada a una competición de Kaggle.
 
 Comparo cuatro experimentos, desde una CNN entrenada desde cero hasta VGG16 preentrenada con ImageNet. El modelo elegido obtiene un **98,72 % de accuracy en validación** y un **91,0 % en el Public Score de Kaggle**.
@@ -57,6 +59,10 @@ Antes, cambia las rutas de `/kaggle/input/...` por la carpeta donde tengas las i
 ## Tecnologías
 
 Python · TensorFlow · Keras · VGG16 · NumPy · pandas · Matplotlib · Kaggle
+
+## Licencia
+
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE).
 
 ## Autor
 
