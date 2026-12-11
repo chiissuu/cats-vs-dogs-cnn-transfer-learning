@@ -1,6 +1,7 @@
 # Perros y gatos con CNN y aprendizaje por transferencia
 
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)](LICENSE)
+[![Kaggle](https://img.shields.io/badge/Kaggle-notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/chiissuu/cyd-jesus-leon-romero-atienza)
 
 Clasificación de imágenes de perros y gatos con redes neuronales convolucionales en Keras y TensorFlow. Es la práctica de la asignatura de Inteligencia Artificial (curso 2026-2027), presentada a una competición de Kaggle.
 
@@ -44,6 +45,8 @@ Las conclusiones principales son tres:
 - El **aprendizaje por transferencia** (E2) es el salto más grande.
 
 ## Ejecutar
+
+Puedes ver el notebook ejecutado o copiarlo y ejecutarlo directamente en [Kaggle](https://www.kaggle.com/code/chiissuu/cyd-jesus-leon-romero-atienza), con **Copy & Edit**.
 
 El notebook está pensado para Kaggle: lee las imágenes de `/kaggle/input/competitions/...`. Para ejecutarlo hace falta unirse a la competición y añadir sus datos al notebook. Las imágenes **no se incluyen** en el repositorio.
 
